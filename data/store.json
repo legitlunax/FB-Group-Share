@@ -1,0 +1,280 @@
+{
+  "groups": [
+    {
+      "id": "grp_959d482c",
+      "name": "MU Online Internacional",
+      "facebookGroupId": "posteatuservidordemuonlineinternacional",
+      "url": "https://m.facebook.com/groups/posteatuservidordemuonlineinternacional/",
+      "category": "Community",
+      "memberCount": 1500,
+      "deliveryMode": "sandbox",
+      "webhookUrl": "",
+      "graphAccessToken": "",
+      "cooldownHours": 12,
+      "enabled": true,
+      "lastPostedAt": null,
+      "createdAt": "2026-11-13T04:46:28.047Z"
+    },
+    {
+      "id": "grp_8dc85c02",
+      "name": "Austin SaaS Operators",
+      "facebookGroupId": "99812345678",
+      "url": "https://www.facebook.com/groups/99812345678",
+      "category": "Local SaaS",
+      "memberCount": 1500,
+      "deliveryMode": "sandbox",
+      "webhookUrl": "",
+      "graphAccessToken": "",
+      "cooldownHours": 12,
+      "enabled": true,
+      "lastPostedAt": "2026-11-13T04:58:15.831Z",
+      "createdAt": "2026-11-13T04:39:26.928Z"
+    },
+    {
+      "id": "grp_makers_hub",
+      "name": "Indie Product Builders & Founders",
+      "facebookGroupId": "84920174211904",
+      "url": "https://www.facebook.com/groups/84920174211904",
+      "category": "SaaS & Founders",
+      "memberCount": 18420,
+      "deliveryMode": "sandbox",
+      "webhookUrl": "",
+      "graphAccessToken": "",
+      "cooldownHours": 12,
+      "enabled": true,
+      "lastPostedAt": "2026-11-13T10:09:54.883Z",
+      "createdAt": "2026-11-08T04:39:03.137Z"
+    },
+    {
+      "id": "grp_local_studio",
+      "name": "Creative Studio & Design Operations",
+      "facebookGroupId": "51903827164509",
+      "url": "https://www.facebook.com/groups/51903827164509",
+      "category": "Design & Creative",
+      "memberCount": 9640,
+      "deliveryMode": "sandbox",
+      "webhookUrl": "",
+      "graphAccessToken": "",
+      "cooldownHours": 24,
+      "enabled": true,
+      "lastPostedAt": "2026-11-13T10:09:54.883Z",
+      "createdAt": "2026-11-09T04:39:03.137Z"
+    },
+    {
+      "id": "grp_growth_automation",
+      "name": "B2B Community Growth Network",
+      "facebookGroupId": "30948172655120",
+      "url": "https://www.facebook.com/groups/30948172655120",
+      "category": "Marketing & Growth",
+      "memberCount": 24150,
+      "deliveryMode": "sandbox",
+      "webhookUrl": "",
+      "graphAccessToken": "",
+      "cooldownHours": 24,
+      "enabled": true,
+      "lastPostedAt": null,
+      "createdAt": "2026-11-10T04:39:03.137Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post_1b30724a",
+      "title": "Austin Founder Coffee",
+      "message": "{Hey|Hello} {group_name}! Joining us for Friday founder coffee?",
+      "linkUrl": "",
+      "imageUrl": "/src/assets/images/sample_product_launch_1794544521162.jpg",
+      "targetGroupIds": [
+        "grp_8dc85c02"
+      ],
+      "scheduledAt": "2026-11-15T06:39:00.000Z",
+      "recurrence": "daily",
+      "customIntervalHours": 24,
+      "status": "scheduled",
+      "runCount": 2,
+      "lastRunAt": "2026-11-13T04:58:15.831Z",
+      "lastError": null,
+      "createdAt": "2026-11-13T04:39:46.295Z"
+    },
+    {
+      "id": "post_weekly_checkin",
+      "title": "Weekly Maker Progress Thread",
+      "message": "{Hey|Hello|Good morning} {group_name} — what are you shipping this week? Drop a screenshot or link below so the {group_category} crew can give feedback.",
+      "linkUrl": "https://grouprelay.example.com/weekly-thread",
+      "imageUrl": "/src/assets/images/sample_community_workshop_1794544521500.jpg",
+      "targetGroupIds": [
+        "grp_makers_hub",
+        "grp_local_studio"
+      ],
+      "scheduledAt": "2026-11-20T07:39:03.137Z",
+      "recurrence": "weekly",
+      "customIntervalHours": 168,
+      "status": "scheduled",
+      "runCount": 5,
+      "lastRunAt": "2026-11-13T10:09:54.883Z",
+      "lastError": null,
+      "createdAt": "2026-11-03T04:39:03.137Z"
+    },
+    {
+      "id": "post_workspace_desk",
+      "title": "Q4 Automation Playbook Release",
+      "message": "{Quick heads-up|Sharing a fresh resource} for {group_name}: we compiled our checklist for keeping multi-group publishing consistent without hitting spam limits.",
+      "linkUrl": "https://grouprelay.example.com/playbook",
+      "imageUrl": "/src/assets/images/sample_product_launch_1794544521162.jpg",
+      "targetGroupIds": [
+        "grp_growth_automation"
+      ],
+      "scheduledAt": "2026-11-13T12:39:03.137Z",
+      "recurrence": "every_3_days",
+      "customIntervalHours": 72,
+      "status": "scheduled",
+      "runCount": 1,
+      "lastRunAt": "2026-11-10T12:39:03.137Z",
+      "lastError": null,
+      "createdAt": "2026-11-10T06:39:03.137Z"
+    },
+    {
+      "id": "post_past_office_hours",
+      "title": "Community Office Hours Recap",
+      "message": "Thanks to everyone from {group_name} who joined yesterday’s teardown session. Notes and action items are live now.",
+      "linkUrl": "",
+      "imageUrl": "",
+      "targetGroupIds": [
+        "grp_makers_hub"
+      ],
+      "scheduledAt": "2026-11-12T12:39:03.137Z",
+      "recurrence": "once",
+      "customIntervalHours": 24,
+      "status": "published",
+      "runCount": 1,
+      "lastRunAt": "2026-11-12T12:39:03.137Z",
+      "lastError": null,
+      "createdAt": "2026-11-11T16:39:03.137Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_da31cd20",
+      "postId": "post_7c0c4663",
+      "postTitle": "Temp Claim Post",
+      "groupId": "grp_a18d7068",
+      "groupName": "Temp Claim Test Group",
+      "deliveryMode": "pull_runner",
+      "renderedMessage": "Testing claim deduplication in Temp Claim Test Group.",
+      "status": "delivered",
+      "httpStatus": 200,
+      "responseSummary": "ok",
+      "dispatchedAt": "2026-11-13T10:14:33.226Z"
+    },
+    {
+      "id": "log_5660d8c3",
+      "postId": "post_weekly_checkin",
+      "postTitle": "Weekly Maker Progress Thread",
+      "groupId": "grp_local_studio",
+      "groupName": "Creative Studio & Design Operations",
+      "deliveryMode": "sandbox",
+      "renderedMessage": "Good morning Creative Studio & Design Operations — what are you shipping this week? Drop a screenshot or link below so the Design & Creative crew can give feedback.",
+      "status": "sandbox_ok",
+      "httpStatus": 200,
+      "responseSummary": "Sandbox dispatch completed (dry-run verified)",
+      "dispatchedAt": "2026-11-13T10:09:54.883Z"
+    },
+    {
+      "id": "log_90bcc588",
+      "postId": "post_weekly_checkin",
+      "postTitle": "Weekly Maker Progress Thread",
+      "groupId": "grp_makers_hub",
+      "groupName": "Indie Product Builders & Founders",
+      "deliveryMode": "sandbox",
+      "renderedMessage": "Hello Indie Product Builders & Founders — what are you shipping this week? Drop a screenshot or link below so the SaaS & Founders crew can give feedback.",
+      "status": "sandbox_ok",
+      "httpStatus": 200,
+      "responseSummary": "Sandbox dispatch completed (dry-run verified)",
+      "dispatchedAt": "2026-11-13T10:09:54.883Z"
+    },
+    {
+      "id": "log_dcddf265",
+      "postId": "post_1b30724a",
+      "postTitle": "Austin Founder Coffee",
+      "groupId": "grp_8dc85c02",
+      "groupName": "Austin SaaS Operators",
+      "deliveryMode": "sandbox",
+      "renderedMessage": "Hello Austin SaaS Operators! Joining us for Friday founder coffee?",
+      "status": "delivered",
+      "httpStatus": 200,
+      "responseSummary": "Posted manually via Assisted Post",
+      "dispatchedAt": "2026-11-13T04:58:15.831Z"
+    },
+    {
+      "id": "log_bc565f40",
+      "postId": "test_6d1859",
+      "postTitle": "Connection Test Dispatch",
+      "groupId": "grp_959d482c",
+      "groupName": "MU Online Internacional",
+      "deliveryMode": "sandbox",
+      "renderedMessage": "Connection verification ping for MU Online Internacional.",
+      "status": "sandbox_ok",
+      "httpStatus": 200,
+      "responseSummary": "Sandbox dispatch completed (dry-run verified)",
+      "dispatchedAt": "2026-11-13T04:56:17.524Z"
+    },
+    {
+      "id": "log_792a3dc4",
+      "postId": "test_00a7b2",
+      "postTitle": "Connection Test Dispatch",
+      "groupId": "grp_959d482c",
+      "groupName": "MU Online Internacional",
+      "deliveryMode": "sandbox",
+      "renderedMessage": "Connection verification ping for MU Online Internacional.",
+      "status": "sandbox_ok",
+      "httpStatus": 200,
+      "responseSummary": "Sandbox dispatch completed (dry-run verified)",
+      "dispatchedAt": "2026-11-13T04:56:16.122Z"
+    },
+    {
+      "id": "log_e0a78d62",
+      "postId": "post_1b30724a",
+      "postTitle": "Austin Founder Coffee",
+      "groupId": "grp_8dc85c02",
+      "groupName": "Austin SaaS Operators",
+      "deliveryMode": "sandbox",
+      "renderedMessage": "Hey Austin SaaS Operators! Joining us for Friday founder coffee?",
+      "status": "sandbox_ok",
+      "httpStatus": 200,
+      "responseSummary": "Sandbox dispatch completed (dry-run verified)",
+      "dispatchedAt": "2026-11-13T04:39:51.524Z"
+    },
+    {
+      "id": "log_seed_1",
+      "postId": "post_past_office_hours",
+      "postTitle": "Community Office Hours Recap",
+      "groupId": "grp_makers_hub",
+      "groupName": "Indie Product Builders & Founders",
+      "deliveryMode": "sandbox",
+      "renderedMessage": "Thanks to everyone from Indie Product Builders & Founders who joined yesterday’s teardown session. Notes and action items are live now.",
+      "status": "sandbox_ok",
+      "httpStatus": 200,
+      "responseSummary": "Sandbox dispatch completed (dry-run verified)",
+      "dispatchedAt": "2026-11-12T12:39:03.137Z"
+    },
+    {
+      "id": "log_seed_2",
+      "postId": "post_workspace_desk",
+      "postTitle": "Q4 Automation Playbook Release",
+      "groupId": "grp_growth_automation",
+      "groupName": "B2B Community Growth Network",
+      "deliveryMode": "sandbox",
+      "renderedMessage": "Quick heads-up for B2B Community Growth Network: we compiled our checklist for keeping multi-group publishing consistent without hitting spam limits.",
+      "status": "sandbox_ok",
+      "httpStatus": 200,
+      "responseSummary": "Sandbox dispatch completed (dry-run verified)",
+      "dispatchedAt": "2026-11-10T12:39:03.137Z"
+    }
+  ],
+  "settings": {
+    "defaultWebhookUrl": "",
+    "defaultCooldownHours": 12,
+    "timezoneLabel": "Local Browser / UTC",
+    "autoSchedulerEnabled": true
+  },
+  "oauthSession": null
+}
